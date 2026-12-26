@@ -204,7 +204,7 @@ export default function FounderConnectModal({
           CollabKaro is currently in <strong>private preview</strong>. We are
           hosting 1-on-1 walkthroughs with brand leaders, creators, agency
           directors, and prospective partners to demonstrate our milestone
-          escrow engine, GST/TDS compliant payouts, and AI campaign matchmaking.
+          milestone payment engine, GST/TDS compliant payouts, and AI campaign matchmaking.
         </p>
 
         {/* Action Blocks */}
@@ -259,7 +259,7 @@ export default function FounderConnectModal({
                 paddingLeft: "40px",
               }}
             >
-              Experience live creator discovery, automated milestone escrow, and
+              Experience live creator discovery, automated milestone payments, and
               instant UPI payouts tailored to your campaigns.
             </p>
             <div style={{ paddingLeft: "40px", paddingTop: "4px" }}>
@@ -585,7 +585,7 @@ export default function FounderConnectModal({
           }}
         >
           <ShieldCheck style={{ width: "14px", height: "14px", color: "#16A34A" }} />
-          <span>Collab-Tribe Sovereign Escrow &amp; Dual-Boundary Verified</span>
+          <span>Milestone Payments &amp; Dual-Boundary Verified</span>
         </div>
       </div>
     </div>

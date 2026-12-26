@@ -38,7 +38,7 @@ export default function BrandLandingPage() {
                 The Performance-Driven Influencer Marketing Platform for <em>India's Fastest-Growing Brands</em>
               </h1>
               <p className="portal-hero-subtitle">
-                Eliminate ghosting, messy WhatsApp threads, and advance payment risk. Post quantitative campaign briefs, discover vetted creators by audience tier &amp; engagement rate, and manage end-to-end deliverables with guaranteed milestone escrow.
+                Eliminate ghosting, messy WhatsApp threads, and advance payment risk. Post quantitative campaign briefs, discover vetted creators by audience tier &amp; engagement rate, and manage end-to-end deliverables with milestone payment protection.
               </p>
 
               <div className="portal-hero-cta">
@@ -54,7 +54,7 @@ export default function BrandLandingPage() {
               <div className="portal-trust-chips">
                 <div className="portal-trust-chip">
                   <Check size={14} className="text-emerald" />
-                  <span>100% Protected Escrow</span>
+                  <span>Milestone Payment Protection</span>
                 </div>
                 <div className="portal-trust-chip">
                   <Check size={14} className="text-emerald" />
@@ -88,7 +88,7 @@ export default function BrandLandingPage() {
                       <strong>28 Scored</strong>
                     </div>
                     <div className="mockup-metric-box">
-                      <small>Escrow Secured</small>
+                      <small>Milestones Protected</small>
                       <strong>₹3,40,000</strong>
                     </div>
                   </div>
@@ -159,9 +159,9 @@ export default function BrandLandingPage() {
               <div className="feature-icon-wrap" style={{ background: "#ECFDF5", color: "#059669" }}>
                 <ShieldCheck size={24} />
               </div>
-              <h3>Risk-Free Milestone Escrow</h3>
+              <h3>Milestone Payment Protection</h3>
               <p>
-                Your funds remain safely locked in platform escrow until you inspect video drafts and approve the live post. Zero risk of disappearing creators or unmet brief terms.
+                Milestone payments are committed until you inspect video drafts and approve the live post, giving you a clear sign-off point before any release.
               </p>
             </div>
 

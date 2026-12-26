@@ -34,7 +34,7 @@ export default function HomeLandingPage() {
           </h1>
 
           <p className="master-hero-subtitle">
-            One unified platform connecting India's top consumer labels with vetted creators. Powered by quantitative campaign briefs, explainable AI matchmaking, guaranteed milestone escrow, and instant UPI payouts.
+            One unified platform connecting India's top consumer labels with vetted creators. Powered by quantitative campaign briefs, explainable AI matchmaking, milestone payment protection, and instant UPI payouts.
           </p>
 
           {/* Two Distinct Gateway Cards: Brand Portal vs Creator Portal */}
@@ -47,7 +47,7 @@ export default function HomeLandingPage() {
               </div>
               <h2>Hire Vetted Creators with Zero Risk</h2>
               <p>
-                Launch quantitative briefs with strict follower &amp; engagement thresholds. Receive scored pitches, fund milestone escrow, and manage ASCI-compliant deliverables with automated GST &amp; TDS.
+                Launch quantitative briefs with strict follower &amp; engagement thresholds. Receive scored pitches, commit milestone payments, and manage ASCI-compliant deliverables with automated GST &amp; TDS.
               </p>
 
               <div className="gateway-perks">
@@ -57,7 +57,7 @@ export default function HomeLandingPage() {
                 </div>
                 <div>
                   <CheckCircle2 size={16} className="text-blue" />
-                  <span>100% Protected milestone escrow (Razorpay Route)</span>
+                  <span>Milestone payment protection</span>
                 </div>
                 <div>
                   <CheckCircle2 size={16} className="text-blue" />
@@ -84,7 +84,7 @@ export default function HomeLandingPage() {
               </div>
               <h2>Monetize Your Influence with Guaranteed Pay</h2>
               <p>
-                Set up your live public media kit with verified IG and YouTube metrics. Pitch custom counter-rates to verified D2C briefs, work under locked escrow, and get paid 24/7 straight to your UPI.
+                Set up your live public media kit with verified IG and YouTube metrics. Pitch custom counter-rates to verified D2C briefs, work under committed milestone payments, and get paid 24/7 straight to your UPI.
               </p>
 
               <div className="gateway-perks">
@@ -122,7 +122,7 @@ export default function HomeLandingPage() {
           <div className="master-stats-grid">
             <div className="master-stat-item">
               <strong>₹2.5Cr+</strong>
-              <span>Protected in Milestone Escrow</span>
+              <span>Milestones protected</span>
             </div>
             <div className="master-stat-item">
               <strong>12,000+</strong>

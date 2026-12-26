@@ -24,8 +24,8 @@ export default function Footer() {
             <div className="ck26-trust-item">
               <ShieldCheck className="text-emerald" size={24} />
               <div>
-                <strong>Milestone Escrow</strong>
-                <span>Protected escrow holds funds until deliverable sign-off</span>
+                <strong>Milestone Payments</strong>
+                <span>Milestone payments release on deliverable sign-off</span>
               </div>
             </div>
             <div className="ck26-trust-item">
@@ -114,7 +114,7 @@ export default function Footer() {
                   <a href={appUrl("/register?role=creator")}>Join to Unlock Briefs</a>
                 </li>
                 <li>
-                  <Link to="/how-it-works">How Creator Escrow Works</Link>
+                  <Link to="/how-it-works">How Milestone Payments Work</Link>
                 </li>
                 <li>
                   <a href={appUrl("/login")}>Creator Sign In</a>
@@ -136,7 +136,7 @@ export default function Footer() {
                   <a href={appUrl("/register?role=brand")}>Post Campaign Brief</a>
                 </li>
                 <li>
-                  <Link to="/how-it-works">Milestone Escrow &amp; Taxes</Link>
+                  <Link to="/how-it-works">Milestone Payments &amp; Taxes</Link>
                 </li>
                 <li>
                   <a href={appUrl("/login")}>Brand Workspace Sign In</a>
@@ -177,7 +177,7 @@ export default function Footer() {
             <span>Terms of Service</span>
             <span>Privacy Policy</span>
             <span>ASCI Guidelines</span>
-            <span>Escrow Terms</span>
+            <span>Payment Terms</span>
           </div>
         </div>
       </div>

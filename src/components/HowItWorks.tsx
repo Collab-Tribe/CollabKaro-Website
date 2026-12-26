@@ -68,10 +68,10 @@ export default function HowItWorks({ forcedRole }: HowItWorksProps) {
     {
       num: "03",
       icon: ShieldCheck,
-      title: "Lock Escrow & Sign Contract",
+      title: "Set Milestones & Sign Contract",
       tag: "100% Risk-Free",
       description:
-        "Fund milestone-based escrow before work begins. Funds remain secure in platform escrow until you inspect and approve drafts. Standard legally-binding Indian digital contracts are auto-signed.",
+        "Set milestone payments before work begins. Payments are committed against each milestone and released only after you inspect and approve drafts. Standard legally-binding Indian digital contracts are auto-signed.",
       highlight: "ASCI-compliant terms & usage rights authorization",
       color: "#059669",
       bgColor: "#ECFDF5",
@@ -82,7 +82,7 @@ export default function HowItWorks({ forcedRole }: HowItWorksProps) {
       title: "Review Drafts, Approve & Pay",
       tag: "Instant Payout",
       description:
-        "Review video/image drafts in the Deal Room. Request timestamped revisions with 1 click. Once approved, the post goes live, metrics are verified, and escrow releases seamlessly with auto-TDS.",
+        "Review video/image drafts in the Deal Room. Request timestamped revisions with 1 click. Once approved, the post goes live, metrics are verified, and the milestone payment is released with auto-TDS.",
       highlight: "Automated GST e-invoices and TDS (194J/O) receipts",
       color: "#EA580C",
       bgColor: "#FFF7ED",
@@ -115,10 +115,10 @@ export default function HowItWorks({ forcedRole }: HowItWorksProps) {
     {
       num: "03",
       icon: Lock,
-      title: "Deliver Work Under Escrow",
+      title: "Deliver Work Against Milestones",
       tag: "Guaranteed Payment",
       description:
-        "Never chase brands for unpaid invoices again. You never produce content until the brand's funds are safely locked in CollabKaro Escrow. Your payment is 100% guaranteed upon brief completion.",
+        "Never chase brands for unpaid invoices again. You never produce content until the brand has committed milestone payments. Your payment is tied to brief completion.",
       highlight: "Protected milestones before you shoot a single frame",
       color: "#059669",
       bgColor: "#ECFDF5",
@@ -138,8 +138,8 @@ export default function HowItWorks({ forcedRole }: HowItWorksProps) {
 
   const brandFaqs = [
     {
-      q: "How does escrow payment protect my brand's budget?",
-      a: "When you accept a creator's pitch, your campaign fee is safely held in CollabKaro's protected escrow account. The creator only receives payment after you have reviewed, requested any necessary revisions, and approved the final live post. If a creator fails to deliver within the SLA, your funds are refunded immediately.",
+      q: "How do milestone payments protect my brand's budget?",
+      a: "When you accept a creator's pitch, your campaign fee is committed against the milestone in CollabKaro's payment flow. The creator only receives payment after you have reviewed, requested any necessary revisions, and approved the final live post. If a creator fails to deliver within the SLA, the committed amount is returned to you.",
     },
     {
       q: "Can I specify minimum follower counts and engagement criteria?",
@@ -162,7 +162,7 @@ export default function HowItWorks({ forcedRole }: HowItWorksProps) {
     },
     {
       q: "How do I know I will get paid after delivering the content?",
-      a: "With CollabKaro Escrow, brands are required to deposit the full collaboration fee into escrow before you begin creating. Once you submit the approved deliverable, funds are released directly to your UPI ID or bank account without any invoice chasing.",
+      a: "With CollabKaro milestone payments, brands are required to commit the full collaboration fee before you begin creating. Once you submit the approved deliverable, payment is released directly to your UPI ID or bank account without any invoice chasing.",
     },
     {
       q: "What if a brand asks for too many revisions?",
@@ -200,8 +200,8 @@ export default function HowItWorks({ forcedRole }: HowItWorksProps) {
         </h2>
         <p className="ck26-how-subtitle">
           {persona === "brands"
-            ? "From quantitative briefs and explainable creator matching to milestone escrow and ASCI compliance, CollabKaro runs high-ROI campaigns with zero guesswork."
-            : "Monetize your craft with confidence. Get direct brand access, guaranteed escrow milestone protection, and instant UPI payouts upon content approval."}
+            ? "From quantitative briefs and explainable creator matching to milestone payment protection and ASCI compliance, CollabKaro runs high-ROI campaigns with zero guesswork."
+            : "Monetize your craft with confidence. Get direct brand access, milestone payment protection, and instant UPI payouts upon content approval."}
         </p>
 
         {/* Dual Persona Switcher: Only render when not strictly locked to a single role */}
@@ -235,7 +235,7 @@ export default function HowItWorks({ forcedRole }: HowItWorksProps) {
       <div className="ck26-value-banner">
         <div className="ck26-value-pill">
           <ShieldCheck size={16} className="text-emerald" />
-          <span>100% Protected Escrow</span>
+          <span>Milestone Payment Protection</span>
         </div>
         <div className="ck26-value-pill">
           <Zap size={16} className="text-coral" />
@@ -280,7 +280,7 @@ export default function HowItWorks({ forcedRole }: HowItWorksProps) {
         </div>
       </div>
 
-      {/* Interactive Escrow & Security Callout */}
+      {/* Interactive Milestone Payment Callout */}
       <div className="ck26-escrow-card">
         <div className="ck26-escrow-content">
           <div className="ck26-escrow-badge">
@@ -294,13 +294,13 @@ export default function HowItWorks({ forcedRole }: HowItWorksProps) {
           </h3>
           <p>
             {persona === "brands"
-              ? "CollabKaro acts as an impartial escrow fiduciary. Pre-fund campaign milestones into a segregated account, giving verified creators confidence to prioritize your brief. Funds release only after you review and approve the live post."
-              : "Never produce content on empty promises. With CollabKaro Escrow, brands deposit 100% of your collaboration fee upfront before you shoot a single frame. Funds release straight to your UPI or Bank upon deliverable sign-off."}
+              ? "CollabKaro acts as an impartial middle layer for milestone payments. Commit campaign milestones up front, giving verified creators confidence to prioritize your brief. Payments release only after you review and approve the live post."
+              : "Never produce content on empty promises. With CollabKaro milestone payments, brands commit your collaboration fee upfront before you shoot a single frame. Payment releases straight to your UPI or Bank upon deliverable sign-off."}
           </p>
           <div className="ck26-escrow-stats">
             <div>
               <strong>₹2.5Cr+</strong>
-              <span>Protected in Escrow</span>
+              <span>Milestones protected</span>
             </div>
             <div>
               <strong>&lt; 24 Hrs</strong>
@@ -341,7 +341,7 @@ export default function HowItWorks({ forcedRole }: HowItWorksProps) {
           </h3>
           <p>
             {persona === "brands"
-              ? "Everything you need to know about briefs, escrow protection, and deliverables."
+              ? "Everything you need to know about briefs, milestone payment protection, and deliverables."
               : "Everything you need to know about media kits, verified metrics, and guaranteed payouts."}
           </p>
         </div>

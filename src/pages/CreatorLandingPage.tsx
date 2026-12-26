@@ -37,7 +37,7 @@ export default function CreatorLandingPage() {
                 The Operating System for <em>India's Next-Gen Creators</em>
               </h1>
               <p className="portal-hero-subtitle">
-                Build a free, shareable live media kit with verified IG and YouTube metrics, transparent rate cards, and direct brand inquiries. Apply to curated brand briefs with one tap and get paid via 100% guaranteed milestone escrow straight to your UPI.
+                Build a free, shareable live media kit with verified IG and YouTube metrics, transparent rate cards, and direct brand inquiries. Apply to curated brand briefs with one tap and get paid via milestone payments straight to your UPI.
               </p>
 
               <div className="portal-hero-cta">
@@ -53,7 +53,7 @@ export default function CreatorLandingPage() {
               <div className="portal-trust-chips">
                 <div className="portal-trust-chip">
                   <Check size={14} className="text-emerald" />
-                  <span>100% Guaranteed Escrow</span>
+                  <span>Milestone Payment Protection</span>
                 </div>
                 <div className="portal-trust-chip">
                   <Check size={14} className="text-emerald" />
@@ -119,7 +119,7 @@ export default function CreatorLandingPage() {
 
                   <div className="mockup-escrow-pill">
                     <ShieldCheck size={14} className="text-emerald" />
-                    <span>Protected by CollabKaro Milestone Escrow</span>
+                    <span>Milestone payments protected by CollabKaro</span>
                   </div>
                 </div>
               </div>
@@ -162,7 +162,7 @@ export default function CreatorLandingPage() {
               <div className="feature-icon-wrap" style={{ background: "#ECFDF5", color: "#059669" }}>
                 <Lock size={24} />
               </div>
-              <h3>Guaranteed Milestone Escrow</h3>
+              <h3>Milestone Payment Protection</h3>
               <p>
                 Never work without guaranteed pay. Brands fund the collaboration milestone upfront before you produce any content. Payment is released immediately upon delivery.
               </p>
